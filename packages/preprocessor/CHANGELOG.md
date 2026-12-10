@@ -3,6 +3,23 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.2.0](https://github.com/hpcc-systems/MAF/compare/@ln-maf/preprocessor@4.1.11...@ln-maf/preprocessor@4.2.0) (2026-12-10)
+
+
+### Bug Fixes
+
+* **preprocessor:** upgrade typescript to 5.x to parse latest @types/node ([419af6a](https://github.com/hpcc-systems/MAF/commit/419af6a6d2ea6b7613758441c867fa4c0017991a))
+
+
+### Features
+
+* improve reports and attachment evidence ([c2d96aa](https://github.com/hpcc-systems/MAF/commit/c2d96aa1304d4618f7bac15a73f8549aec06fbe6))
+* write reports to repository root ([77b0153](https://github.com/hpcc-systems/MAF/commit/77b0153bac664c38791cfdcfe347c2798ab0708c))
+
+
+
+
+
 ## [4.1.11](https://github.com/hpcc-systems/MAF/compare/@ln-maf/preprocessor@4.1.10...@ln-maf/preprocessor@4.1.11) (2026-10-23)
 
 

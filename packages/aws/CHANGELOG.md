@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.2.0](https://github.com/hpcc-systems/MAF/compare/@ln-maf/aws@4.1.12...@ln-maf/aws@4.2.0) (2026-12-10)
+
+
+### Features
+
+* improve reports and attachment evidence ([c2d96aa](https://github.com/hpcc-systems/MAF/commit/c2d96aa1304d4618f7bac15a73f8549aec06fbe6))
+* write reports to repository root ([77b0153](https://github.com/hpcc-systems/MAF/commit/77b0153bac664c38791cfdcfe347c2798ab0708c))
+
+
+
+
+
 ## [4.1.12](https://github.com/hpcc-systems/MAF/compare/@ln-maf/aws@4.1.11...@ln-maf/aws@4.1.12) (2026-10-23)
 
 

@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.2.0](https://github.com/hpcc-systems/MAF/compare/@ln-maf/default-sql@4.1.11...@ln-maf/default-sql@4.2.0) (2026-12-10)
+
+
+### Features
+
+* improve reports and attachment evidence ([c2d96aa](https://github.com/hpcc-systems/MAF/commit/c2d96aa1304d4618f7bac15a73f8549aec06fbe6))
+
+
+
+
+
 ## [4.1.11](https://github.com/hpcc-systems/MAF/compare/@ln-maf/default-sql@4.1.10...@ln-maf/default-sql@4.1.11) (2026-10-23)
 
 
